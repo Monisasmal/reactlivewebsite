@@ -35,3 +35,31 @@ view real-time weather information such as temperature, weather condition, humid
 
 ---
 
+## 📦 How It Works
+
+- User enters a city name
+- The app sends a request to the weather API
+- Weather data is fetched and stored in state
+- UI updates dynamically based on API response
+- Handles invalid city names or empty input gracefully
+
+---
+
+## Preview
+<img width="1356" height="714" alt="image" src="https://github.com/user-attachments/assets/c96c0a77-224c-449f-870d-3b18cec9355f" />
+
+
+**🙋‍♀️ Author**
+
+## Manaswini Sasmal
+
+📲 - 6370094643
+
+👩‍💻 Frontend Developer | React Enthusiast
+
+🔗 Portfolio - https://manaswini-portfolio.vercel.app/
+
+📧 manaswinisasmal5597@gmail.com
+
+🔗 LinkedIn - https://www.linkedin.com/in/manaswini-sasmal-b77a21162/
+
