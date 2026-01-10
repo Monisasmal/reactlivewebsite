@@ -5,6 +5,10 @@ view real-time weather information such as temperature, weather condition, humid
 
 ---
 
+## 🌐 [Live Demo](https://monisasmal.github.io/reactlivewebsite/)
+
+----
+
 ## 🚀 Features
 
 - 🔍 Search weather by city name
@@ -17,3 +21,17 @@ view real-time weather information such as temperature, weather condition, humid
 - ⚡ Fast and user-friendly UI
 
 ---
+
+## 🛠️ Technologies Used
+
+- **React.js**
+- **React Hooks**
+  - `useState`
+  - `useEffect`
+- **JavaScript (ES6+)**
+- **HTML5**
+- **CSS3**
+- **Weather API** (e.g., OpenWeatherMap)
+
+---
+
