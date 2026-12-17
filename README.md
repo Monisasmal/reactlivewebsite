@@ -49,9 +49,7 @@ view real-time weather information such as temperature, weather condition, humid
 <img width="1356" height="714" alt="image" src="https://github.com/user-attachments/assets/c96c0a77-224c-449f-870d-3b18cec9355f" />
 
 
-**🙋‍♀️ Author**
-
-## Manaswini Sasmal
+## 🙋‍♀️ Author - Manaswini Sasmal
 
 📲 - 6370094643
 
